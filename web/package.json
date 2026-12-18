@@ -1,0 +1,32 @@
+{
+  "name": "tracewrite-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test tests/studio.mjs",
+    "build": "vue-tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "@citation-js/core": "^0.7.21",
+    "@citation-js/plugin-bibtex": "^0.7.21",
+    "@citation-js/plugin-ris": "^0.7.21",
+    "@tiptap/core": "^3.35.2",
+    "@tiptap/extension-table": "^3.35.2",
+    "@tiptap/extension-text-style": "^3.35.2",
+    "@tiptap/starter-kit": "^3.35.2",
+    "@types/katex": "^0.16.8",
+    "element-plus": "^2.10.0",
+    "katex": "^0.19.1",
+    "lucide-vue-next": "^0.525.0",
+    "pdfjs-dist": "^4.10.38",
+    "vue": "^3.5.17"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.4",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5",
+    "vue-tsc": "^2.2.12"
+  }
+}

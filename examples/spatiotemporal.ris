@@ -1,0 +1,390 @@
+TY  - JOUR
+ID  - Chen2022BTF
+TI  - Bayesian Temporal Factorization for Multidimensional Time Series Prediction
+AU  - Chen, Xinyu
+AU  - Sun, Lijun
+JO  - IEEE Transactions on Pattern Analysis and Machine Intelligence
+PY  - 2022
+VL  - 44
+IS  - 9
+SP  - 4659
+EP  - 4673
+DO  - 10.1109/TPAMI.2021.3066551
+UR  - https://doi.org/10.1109/TPAMI.2021.3066551
+ER  - 
+
+TY  - CPAPER
+ID  - Shi2015ConvLSTM
+TI  - Convolutional LSTM Network: A Machine Learning Approach for Precipitation Nowcasting
+AU  - Shi, Xingjian
+AU  - Chen, Zhourong
+AU  - Wang, Hao
+AU  - Yeung, Dit-Yan
+AU  - Wong, Wai-Kin
+AU  - Woo, Wang-chun
+T2  - Advances in Neural Information Processing Systems
+PY  - 2015
+VL  - 28
+SP  - 802
+EP  - 810
+PB  - Curran Associates
+CY  - Red Hook, NY
+UR  - https://proceedings.neurips.cc/paper/2015/hash/07563a3fe3bbe7e3ba84431ad9d055af-Abstract.html
+ER  - 
+
+TY  - CPAPER
+ID  - Zhang2017STResNet
+TI  - Deep Spatio-Temporal Residual Networks for Citywide Crowd Flows Prediction
+AU  - Zhang, Junbo
+AU  - Zheng, Yu
+AU  - Qi, Dekang
+T2  - Proceedings of the AAAI Conference on Artificial Intelligence
+PY  - 2017
+VL  - 31
+IS  - 1
+SP  - 1655
+EP  - 1661
+PB  - AAAI Press
+DO  - 10.1609/aaai.v31i1.10735
+UR  - https://doi.org/10.1609/aaai.v31i1.10735
+ER  - 
+
+TY  - CPAPER
+ID  - Yu2018STGCN
+TI  - Spatio-Temporal Graph Convolutional Networks: A Deep Learning Framework for Traffic Forecasting
+AU  - Yu, Bing
+AU  - Yin, Haoteng
+AU  - Zhu, Zhanxing
+T2  - Proceedings of the Twenty-Seventh International Joint Conference on Artificial Intelligence
+PY  - 2018
+SP  - 3634
+EP  - 3640
+PB  - International Joint Conferences on Artificial Intelligence Organization
+DO  - 10.24963/ijcai.2018/505
+UR  - https://doi.org/10.24963/ijcai.2018/505
+ER  - 
+
+TY  - JOUR
+ID  - Zhao2020TGCN
+TI  - T-GCN: A Temporal Graph Convolutional Network for Traffic Prediction
+AU  - Zhao, Ling
+AU  - Song, Yujiao
+AU  - Zhang, Chao
+AU  - Liu, Yu
+AU  - Wang, Pu
+AU  - Lin, Tao
+AU  - Deng, Min
+AU  - Li, Haifeng
+JO  - IEEE Transactions on Intelligent Transportation Systems
+PY  - 2020
+VL  - 21
+IS  - 9
+SP  - 3848
+EP  - 3858
+DO  - 10.1109/TITS.2019.2935152
+UR  - https://doi.org/10.1109/TITS.2019.2935152
+ER  - 
+
+TY  - CPAPER
+ID  - Wu2019GraphWaveNet
+TI  - Graph WaveNet for Deep Spatial-Temporal Graph Modeling
+AU  - Wu, Zonghan
+AU  - Pan, Shirui
+AU  - Long, Guodong
+AU  - Jiang, Jing
+AU  - Zhang, Chengqi
+T2  - Proceedings of the Twenty-Eighth International Joint Conference on Artificial Intelligence
+PY  - 2019
+SP  - 1907
+EP  - 1913
+PB  - International Joint Conferences on Artificial Intelligence Organization
+DO  - 10.24963/ijcai.2019/264
+UR  - https://doi.org/10.24963/ijcai.2019/264
+ER  - 
+
+TY  - CPAPER
+ID  - Bai2020AGCRN
+TI  - Adaptive Graph Convolutional Recurrent Network for Traffic Forecasting
+AU  - Bai, Lei
+AU  - Yao, Lina
+AU  - Li, Can
+AU  - Wang, Xianzhi
+AU  - Wang, Can
+T2  - Advances in Neural Information Processing Systems
+PY  - 2020
+VL  - 33
+SP  - 17804
+EP  - 17815
+PB  - Curran Associates
+CY  - Red Hook, NY
+UR  - https://proceedings.neurips.cc/paper_files/paper/2020/hash/ce1aad92b939420fc17005e5461e6f48-Abstract.html
+ER  - 
+
+TY  - JOUR
+ID  - Zhu2022KSTGCN
+TI  - KST-GCN: A Knowledge-Driven Spatial-Temporal Graph Convolutional Network for Traffic Forecasting
+AU  - Zhu, Jiawei
+AU  - Han, Xing
+AU  - Deng, Hanhan
+AU  - Tao, Chao
+AU  - Zhao, Ling
+AU  - Wang, Pu
+AU  - Lin, Tao
+AU  - Li, Haifeng
+JO  - IEEE Transactions on Intelligent Transportation Systems
+PY  - 2022
+VL  - 23
+IS  - 9
+SP  - 15055
+EP  - 15065
+DO  - 10.1109/TITS.2021.3136287
+UR  - https://doi.org/10.1109/TITS.2021.3136287
+ER  - 
+
+TY  - CPAPER
+ID  - Zheng2020GMAN
+TI  - GMAN: A Graph Multi-Attention Network for Traffic Prediction
+AU  - Zheng, Chuanpan
+AU  - Fan, Xiaoliang
+AU  - Wang, Cheng
+AU  - Qi, Jianzhong
+T2  - Proceedings of the AAAI Conference on Artificial Intelligence
+PY  - 2020
+VL  - 34
+IS  - 1
+SP  - 1234
+EP  - 1241
+PB  - AAAI Press
+DO  - 10.1609/aaai.v34i01.5477
+UR  - https://doi.org/10.1609/aaai.v34i01.5477
+ER  - 
+
+TY  - CPAPER
+ID  - Jiang2023PDFormer
+TI  - PDFormer: Propagation Delay-Aware Dynamic Long-Range Transformer for Traffic Flow Prediction
+AU  - Jiang, Jiawei
+AU  - Han, Chengkai
+AU  - Zhao, Wayne Xin
+AU  - Wang, Jingyuan
+T2  - Proceedings of the AAAI Conference on Artificial Intelligence
+PY  - 2023
+VL  - 37
+IS  - 4
+SP  - 4365
+EP  - 4373
+PB  - AAAI Press
+DO  - 10.1609/aaai.v37i4.25556
+UR  - https://doi.org/10.1609/aaai.v37i4.25556
+ER  - 
+
+TY  - CPAPER
+ID  - Cao2025STDN
+TI  - Spatiotemporal-aware Trend-Seasonality Decomposition Network for Traffic Flow Forecasting
+AU  - Cao, Lingxiao
+AU  - Wang, Bin
+AU  - Jiang, Guiyuan
+AU  - Yu, Yanwei
+AU  - Dong, Junyu
+T2  - Proceedings of the AAAI Conference on Artificial Intelligence
+PY  - 2025
+VL  - 39
+IS  - 11
+SP  - 11463
+EP  - 11471
+PB  - AAAI Press
+DO  - 10.1609/aaai.v39i11.33247
+UR  - https://doi.org/10.1609/aaai.v39i11.33247
+ER  - 
+
+TY  - CPAPER
+ID  - Wang2026UniSTPred
+TI  - UniST-Pred: A Robust Unified Framework for Spatio-Temporal Traffic Forecasting in Transportation Networks Under Disruptions
+AU  - Wang, Yue
+AU  - Difallah, Djellel
+AU  - Karapetyan, Areg
+AU  - Madanat, Samer
+T2  - Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence
+PY  - 2026
+SP  - 7501
+EP  - 7511
+PB  - International Joint Conferences on Artificial Intelligence Organization
+DO  - 10.24963/ijcai.2026/834
+UR  - https://doi.org/10.24963/ijcai.2026/834
+ER  - 
+
+TY  - CPAPER
+ID  - Ji2023STSSL
+TI  - Spatio-Temporal Self-Supervised Learning for Traffic Flow Prediction
+AU  - Ji, Jiahao
+AU  - Wang, Jingyuan
+AU  - Huang, Chao
+AU  - Wu, Junjie
+AU  - Xu, Boren
+AU  - Wu, Zhenhe
+AU  - Zhang, Junbo
+AU  - Zheng, Yu
+T2  - Proceedings of the AAAI Conference on Artificial Intelligence
+PY  - 2023
+VL  - 37
+IS  - 4
+SP  - 4356
+EP  - 4364
+PB  - AAAI Press
+DO  - 10.1609/aaai.v37i4.25555
+UR  - https://doi.org/10.1609/aaai.v37i4.25555
+ER  - 
+
+TY  - CPAPER
+ID  - Li2024UrbanGPT
+TI  - UrbanGPT: Spatio-Temporal Large Language Models
+AU  - Li, Zhonghang
+AU  - Xia, Lianghao
+AU  - Tang, Jiabin
+AU  - Xu, Yong
+AU  - Shi, Lei
+AU  - Xia, Long
+AU  - Yin, Dawei
+AU  - Huang, Chao
+T2  - Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining
+PY  - 2024
+SP  - 5351
+EP  - 5362
+PB  - ACM
+CY  - New York
+DO  - 10.1145/3637528.3671578
+UR  - https://doi.org/10.1145/3637528.3671578
+ER  - 
+
+TY  - CPAPER
+ID  - Ruan2026RAST
+TI  - A Retrieval Augmented Spatio-Temporal Framework for Traffic Prediction
+AU  - Ruan, Weilin
+AU  - Dang, Xilin
+AU  - Zhou, Ziyu
+AU  - Lyu, Sisuo
+AU  - Liang, Yuxuan
+T2  - Proceedings of the AAAI Conference on Artificial Intelligence
+PY  - 2026
+VL  - 40
+IS  - 46
+SP  - 39163
+EP  - 39172
+PB  - AAAI Press
+DO  - 10.1609/aaai.v40i46.41264
+UR  - https://doi.org/10.1609/aaai.v40i46.41264
+ER  - 
+
+TY  - CPAPER
+ID  - Wang2026FedSTGD
+TI  - Unlocking Dynamic Inter-Client Spatial Dependencies: A Federated Spatio-temporal Graph Learning Method for Traffic Flow Forecasting
+AU  - Wang, Feng
+AU  - Chen, Tianxiang
+AU  - Wei, Shuyue
+AU  - Chu, Qian
+AU  - Zhang, Yi
+AU  - Sun, Yifan
+AU  - Zheng, Zhiming
+T2  - Proceedings of the AAAI Conference on Artificial Intelligence
+PY  - 2026
+VL  - 40
+IS  - 2
+SP  - 1123
+EP  - 1131
+PB  - AAAI Press
+DO  - 10.1609/aaai.v40i2.37083
+UR  - https://doi.org/10.1609/aaai.v40i2.37083
+ER  - 
+
+TY  - JOUR
+ID  - Ravuri2021DGMR
+TI  - Skilful precipitation nowcasting using deep generative models of radar
+AU  - Ravuri, Suman
+AU  - Lenc, Karel
+AU  - Willson, Matthew
+AU  - Kangin, Dmitry
+AU  - Lam, Remi
+AU  - Mirowski, Piotr
+AU  - Fitzsimons, Megan
+AU  - Athanassiadou, Maria
+AU  - Kashem, Sheleem
+AU  - Madge, Sam
+AU  - Prudden, Rachel
+AU  - Mandhane, Amol
+AU  - Clark, Aidan
+AU  - Brock, Andrew
+AU  - Simonyan, Karen
+AU  - Hadsell, Raia
+AU  - Robinson, Niall
+AU  - Clancy, Ellen
+AU  - Arribas, Alberto
+AU  - Mohamed, Shakir
+JO  - Nature
+PY  - 2021
+VL  - 597
+IS  - 7878
+SP  - 672
+EP  - 677
+DO  - 10.1038/s41586-021-03854-z
+UR  - https://doi.org/10.1038/s41586-021-03854-z
+ER  - 
+
+TY  - JOUR
+ID  - Bi2023PanguWeather
+TI  - Accurate medium-range global weather forecasting with 3D neural networks
+AU  - Bi, Kaifeng
+AU  - Xie, Lingxi
+AU  - Zhang, Hengheng
+AU  - Chen, Xin
+AU  - Gu, Xiaotao
+AU  - Tian, Qi
+JO  - Nature
+PY  - 2023
+VL  - 619
+IS  - 7970
+SP  - 533
+EP  - 538
+DO  - 10.1038/s41586-023-06185-3
+UR  - https://doi.org/10.1038/s41586-023-06185-3
+ER  - 
+
+TY  - JOUR
+ID  - Price2025GenCast
+TI  - Probabilistic weather forecasting with machine learning
+AU  - Price, Ilan
+AU  - Sanchez-Gonzalez, Alvaro
+AU  - Alet, Ferran
+AU  - Andersson, Tom R.
+AU  - El-Kadi, Andrew
+AU  - Masters, Dominic
+AU  - Ewalds, Timo
+AU  - Stott, Jacklynn
+AU  - Mohamed, Shakir
+AU  - Battaglia, Peter
+AU  - Lam, Remi
+AU  - Willson, Matthew
+JO  - Nature
+PY  - 2025
+VL  - 637
+IS  - 8044
+SP  - 84
+EP  - 90
+DO  - 10.1038/s41586-024-08252-9
+UR  - https://doi.org/10.1038/s41586-024-08252-9
+ER  - 
+
+TY  - CPAPER
+ID  - Nguyen2023ClimaX
+TI  - ClimaX: A foundation model for weather and climate
+AU  - Nguyen, Tung
+AU  - Brandstetter, Johannes
+AU  - Kapoor, Ashish
+AU  - Gupta, Jayesh K.
+AU  - Grover, Aditya
+T2  - Proceedings of the 40th International Conference on Machine Learning
+PY  - 2023
+VL  - 202
+SP  - 25904
+EP  - 25938
+PB  - PMLR
+UR  - https://proceedings.mlr.press/v202/nguyen23a.html
+ER  - 

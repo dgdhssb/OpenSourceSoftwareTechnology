@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 160" fill="none">
+<defs>
+  <linearGradient id="a" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#e5f3ff"/><stop offset="1" stop-color="#a0c6ff"/></linearGradient>
+  <linearGradient id="b" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#85baff"/><stop offset="1" stop-color="#3673fa"/></linearGradient>
+  <linearGradient id="p" x1="0" y1=".25" x2="1" y2=".8"><stop stop-color="#f6fbff"/><stop offset="1" stop-color="#c8dfff"/></linearGradient>
+  <linearGradient id="w" x2=".5" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#eaf3ff"/></linearGradient>
+  <pattern id="grid" width="50" height="26" patternUnits="userSpaceOnUse"><path d="m0 0 50 26m0-26L0 26" stroke="#9ac0fc" opacity=".23" stroke-width=".7"/></pattern>
+  <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".6" stop-color="white"/></linearGradient>
+  <mask id="mask"><path fill="url(#fade)" d="M0 0h340v160H0z"/></mask>
+  <filter id="drop" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="6"/></filter>
+  <g id="paper">
+    <path d="m88 90 113-56 88 42v6q0 3-5 6l-99 52q-6 3-13 0l-81-41q-3-2-3-4Z" fill="url(#a)" stroke="#93bfff"/>
+    <path d="m91 86 104-54q5-3 11 0l80 41q6 3 0 7l-102 53q-6 3-13 0L91 93q-6-4 0-7Z" fill="url(#p)" stroke="#f5fcff"/>
+  </g>
+</defs>
+<path fill="url(#grid)" mask="url(#mask)" d="M0 0h340v160H0z"/>
+<g stroke="#83b2fc" stroke-width="1.1" stroke-dasharray="4 4" stroke-linecap="round">
+ <path d="m4 117 47-25 43 21 97-54 67 35 80-42M47 57l48-24 74 37 41-21 42 20 46-23"/>
+</g>
+<g fill="#92bffa" stroke="white" stroke-width="1.5"><circle cx="95" cy="33" r="3.6"/><circle cx="52" cy="92" r="4"/><circle cx="314" cy="68" r="3.7"/><circle cx="297" cy="46" r="3.7"/></g>
+<path d="m80 104 120-65 105 54-123 63Z" fill="#73a5ff" opacity=".38" filter="url(#drop)"/>
+<use href="#paper" y="5"/>
+<use href="#paper" y="-6"/>
+<use href="#paper" y="-17"/>
+<path d="m92 67 103-53q6-3 12 0l80 40q6 4 0 8l-104 53q-5 3-11 0L92 74q-6-3 0-7Z" fill="url(#w)" stroke="white" stroke-width="2"/>
+<g transform="matrix(.93 .47 -1 .52 196 23)">
+ <rect x="1" width="33" height="8" rx="3" fill="#639aff"/>
+ <rect x="1" y="19" width="68" height="4" rx="2" fill="#bad5ff"/>
+ <rect x="1" y="29" width="62" height="4" rx="2" fill="#bad5ff"/>
+ <rect x="1" y="39" width="68" height="4" rx="2" fill="#bad5ff"/>
+ <rect x="1" y="49" width="44" height="4" rx="2" fill="#bad5ff"/>
+ <rect x="1" y="63" width="31" height="22" rx="3" fill="url(#a)"/>
+ <path d="M39 66h28M39 74h25M39 82h17" stroke="#a9cbff" stroke-width="4" stroke-linecap="round"/>
+</g>
+<path d="m215 97 19-10 20 10v20l-9-2-9 10v-18Z" fill="url(#b)" stroke="#4c88fd" stroke-linejoin="round"/>
+<g transform="translate(58 34) skewY(-20)">
+  <rect width="46" height="42" x="4" y="3" rx="9" fill="#91bcfa"/>
+  <rect width="46" height="42" rx="9" fill="url(#b)" stroke="#c4e1ff"/>
+  <path d="M13 30v-8q0-9 9-10v4q-4 1-4 6h4v8Zm13 0v-8q0-9 9-10v4q-4 1-4 6h4v8Z" fill="white"/>
+</g>
+<g transform="translate(265 10) skewY(22)">
+  <rect width="34" height="33" x="-3" y="3" rx="6" fill="#abcaff"/>
+  <rect width="34" height="33" rx="6" fill="url(#w)" stroke="white"/>
+  <path d="M8 10h18M8 16h11M8 22h16" stroke="#72a2ff" stroke-width="2.7" stroke-linecap="round"/>
+</g>
+<g stroke="#83afff" stroke-width="2" stroke-linecap="round"><path d="M141 14v10m-5-5h10m147 88v10m-5-5h10M60 119v8m-4-4h8"/></g>
+</svg>

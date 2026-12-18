@@ -1,0 +1,13 @@
+* text=auto
+*.sh text eol=lf
+*.cmd text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.docx binary
+*.png binary
+*.whl binary
+web/dist/** -text linguist-generated
+offline/** -text linguist-vendored
+examples/workspace/files/** binary
+examples/workspace/records.json text eol=lf

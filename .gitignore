@@ -1,0 +1,27 @@
+# 私有设置、个人资料与运行缓存
+/data/
+*.db
+*.db-*
+*.sqlite*
+.env
+.env.*
+*.key
+*.pem
+ai.local.json
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.cache/
+.ruff_cache/
+.pytest_cache/
+node_modules/
+*.tsbuildinfo
+*.log
+~$*
+.~lock.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# web/dist 与 offline 是有意保留的课堂启动资源
